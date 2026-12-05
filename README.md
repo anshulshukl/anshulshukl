@@ -61,11 +61,8 @@ class AnshulShukla:
 ## 🤝 Let's Connect
 
 <p align="center">
-  <!-- TODO: replace the # links with your real profiles -->
-  <a href="#"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="#"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-  <a href="#"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="#"><img src="https://img.shields.io/badge/Portfolio-00f7ff?style=for-the-badge&logo=googlechrome&logoColor=black"/></a>
+  <a href="https://www.linkedin.com/in/anshul-shukla-019213293"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://github.com/anshulshukl"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 </p>
 
 <p align="center"><b>💬 Need a website, automation or ads that actually sell? DM me.</b></p>
