@@ -1,73 +1,32 @@
-<!-- ===== HEADER ===== -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:00f7ff&height=200&section=header&text=Anshul%20Shukla&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Websites%20%E2%80%A2%20Automations%20%E2%80%A2%20AI%20UGC%20Ads%20%E2%80%A2%20Paid%20Ads&descAlignY=58&descSize=18" width="100%"/>
+<img src="assets/header.svg" width="100%" alt="Hi, I'm Anshul Shukla. I build websites, automate work, make AI UGC ads and run paid ads.">
+
+I build the website, automate the busywork with AI, make the ads and run them. One person covering the whole path from the first click to a paying customer.
+
+<img src="assets/pipeline.svg" width="100%" alt="What I do: Website, Automation, AI UGC Ads, Paid Ads.">
+
+### Work
+
+<p>
+  <a href="https://github.com/anshulshukl/AI-Analyst-Crew"><img src="assets/project-01.svg" width="49%" alt="AI Analyst Crew: multi-agent research system on LangGraph"></a>
+  <a href="https://github.com/anshulshukl/TicketPilot-E-commerce-support-agent"><img src="assets/project-02.svg" width="49%" alt="TicketPilot: e-commerce support agent with refund guardrails"></a>
+  <a href="https://github.com/anshulshukl/SeatRush"><img src="assets/project-03.svg" width="49%" alt="SeatRush: flash-sale seat booking backend"></a>
+  <a href="https://github.com/anshulshukl/Guardlens-ai"><img src="assets/project-04.svg" width="49%" alt="Guardlens AI: real-time camera feed analysis"></a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/anshulshukl">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=I+build+websites+that+convert+%F0%9F%9A%80;I+automate+boring+work+with+AI+%F0%9F%A4%96;I+create+AI+UGC+ads+that+sell+%F0%9F%8E%AC;I+run+ads+that+bring+customers+%F0%9F%93%88" alt="Typing SVG" />
-  </a>
+### Tools
+
+<img src="assets/stack.svg" width="100%" alt="Tools. AI: LangGraph, LLM Agents, YOLOv8, Transformers, Streamlit. Backend: Python, FastAPI, PostgreSQL, Redis, RabbitMQ, Docker. Growth: Websites, HTML/JS, Meta Ads, AI UGC Video.">
+
+### Activity
+
+<p>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=anshulshukl&theme=tokyonight" height="165" alt="GitHub stats">
+  <img src="https://streak-stats.demolab.com?user=anshulshukl&theme=tokyonight&hide_border=true&background=0a0b14&ring=22d3ee&fire=a855f7&currStreakLabel=22d3ee" height="165" alt="GitHub streak">
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=anshulshukl&label=Profile%20views&color=00f7ff&style=for-the-badge" alt="profile views"/>
-  <img src="https://img.shields.io/github/followers/anshulshukl?label=Followers&style=for-the-badge&color=302b63&logo=github" alt="followers"/>
-</p>
-
----
-
-## ⚡ About Me
-
-```python
-class AnshulShukla:
-    def __init__(self):
-        self.builds   = ["Websites", "AI Agents", "Automations"]
-        self.creates  = ["AI UGC Ads", "Ad Creatives"]
-        self.runs     = ["Meta Ads", "Performance Campaigns"]
-        self.stack    = ["Python", "JavaScript", "HTML/CSS", "LLMs"]
-        self.motto    = "If it's repetitive, automate it. If it's good, scale it with ads."
-```
-
-## 🛠️ What I Do
-
-| | Service | What you get |
-|---|---|---|
-| 🌐 | **Websites** | Fast, modern, mobile-first sites and landing pages |
-| ⚙️ | **Automations** | AI agents and workflows that save hours every week |
-| 🎬 | **AI UGC Ads** | Realistic AI-made creator-style video ads |
-| 📈 | **Ads Management** | Campaigns set up, tested and scaled for results |
-
-## 🧰 Tech Stack
+<a href="https://www.linkedin.com/in/anshul-shukla-019213293"><img src="assets/footer.svg" width="100%" alt="Need a website, an automation or ads that sell? Let's talk."></a>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,html,css,tailwind,react,nodejs,vercel,git,github,vscode&theme=dark&perline=11" />
-</p>
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=anshulshukl&theme=tokyonight" width="95%"/>
-</p>
-
-<p align="center">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=anshulshukl&theme=tokyonight" />
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=anshulshukl&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=anshulshukl&theme=tokyonight&hide_border=true&background=0d1117&ring=00f7ff&fire=00f7ff&currStreakLabel=00f7ff" />
-</p>
-
-## 🤝 Let's Connect
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/anshul-shukla-019213293"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://github.com/anshulshukl"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-</p>
-
-<p align="center"><b>💬 Need a website, automation or ads that actually sell? DM me.</b></p>
-
-<!-- ===== FOOTER ===== -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f7ff,50:302b63,100:0f0c29&height=120&section=footer" width="100%"/>
+  <a href="https://www.linkedin.com/in/anshul-shukla-019213293"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <img src="https://komarev.com/ghpvc/?username=anshulshukl&label=Profile%20views&color=22d3ee&style=for-the-badge" alt="Profile views">
 </p>
